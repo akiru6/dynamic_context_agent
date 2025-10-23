@@ -1,0 +1,49 @@
+# -----------------------------------------------------------------------------
+# .gitignore for Python AI Agent Project
+# -----------------------------------------------------------------------------
+
+# --- Secrets and Environment Variables ---
+# ！！！极其重要：绝不提交包含API密钥或其他敏感信息的文件
+.env
+.env.*
+
+# --- Python Virtual Environments ---
+# 忽略整个虚拟环境文件夹，它包含了所有已安装的包
+venv/
+env/
+*/venv/
+*/env/
+
+# --- Python Cache and Build Artifacts ---
+# 忽略Python运行时生成的缓存文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 忽略Python的构建、分发和安装文件
+build/
+dist/
+*.egg-info/
+*.egg
+
+# --- Operating System Files ---
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# --- IDE and Editor Directories ---
+# 忽略特定于编辑器的设置文件
+.vscode/
+.idea/ # For PyCharm / JetBrains IDEs
+
+# --- Log Files ---
+# 忽略所有日志文件，包括ADK生成的日志
+*.log
+logs/
+
+# --- Jupyter Notebook Checkpoints ---
+# 如果你使用Jupyter Notebook，忽略自动生成的检查点
+.ipynb_checkpoints/
